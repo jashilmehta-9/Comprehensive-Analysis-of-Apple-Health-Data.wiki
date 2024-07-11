@@ -1,4 +1,3 @@
-Welcome to the Comprehensive-Analysis-of-Apple-Health-Data wiki!
 Comprehensive Analysis of Apple Health Data
 
 Project Overview:
