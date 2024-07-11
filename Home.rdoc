@@ -1,4 +1,4 @@
-= ((*Comprehensive Analysis of Apple Health Data*))
+((*Comprehensive Analysis of Apple Health Data*))
 
 Project Overview:
 This project involves an in-depth analysis of personal health data collected from Apple Watch and iPhone to uncover patterns and trends in physical activity. Advanced data analysis techniques such as clustering, regression, and time series analysis were employed to gain valuable insights. Interactive visualizations were also created to effectively present the findings.
